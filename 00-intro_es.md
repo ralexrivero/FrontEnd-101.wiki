@@ -4,17 +4,17 @@ En este curso aprenderás los conceptos básicos de Frontend y Programación. Se
 
 ## Tabla de contenidos
 
-  - [¿Qué es una página web?](#¿Qué-es-una-página-web)
-  - [¿Qué es un sitio web?](#¿Qué-es-un-sitio-web)
-  - [¿Qué es HTML?](#¿Qué-es-HTML)
-  - [¿Qué es CSS?](#¿Qué-es-CSS)
-  - [¿Qué es Javascript?](#¿Qué-es-Javascript)
-  - [¿Qué es un navegador web?](#¿Qué-es-un-navegador-web)
-  - [¿Qué es un servidor web?](#¿Qué-es-un-servidor-web)
-  - [¿Qué es una red?](#¿Qué-es-una-red)
-  - [¿Qué es internet?](#¿Qué-es-internet)
-  - [Cómo funciona internet](#Cómo-funciona-internet)
-  - [Frameworks y librerías](#Frameworks-y-librerías)
+- [¿Qué es una página web?](#¿Qué-es-una-página-web)
+- [¿Qué es un sitio web?](#¿Qué-es-un-sitio-web)
+- [¿Qué es HTML?](#¿Qué-es-HTML)
+- [¿Qué es CSS?](#¿Qué-es-CSS)
+- [¿Qué es Javascript?](#¿Qué-es-Javascript)
+- [¿Qué es un navegador web?](#¿Qué-es-un-navegador-web)
+- [¿Qué es un servidor web?](#¿Qué-es-un-servidor-web)
+- [¿Qué es una red?](#¿Qué-es-una-red)
+- [¿Qué es internet?](#¿Qué-es-internet)
+- [Cómo funciona internet](#Cómo-funciona-internet)
+- [Frameworks y librerías](#Frameworks-y-librerías)
 
 ## ¿Qué es una página web?
 
@@ -58,6 +58,6 @@ Internet funciona a través de la interconexión de redes privadas y públicas q
 
 ## Frameworks y librerías
 
-predefinidos que facilitan la creación de aplicaciones web. Ofrecen un marco de trabajo que incluye estructuras de diseño, reglas de estilo y componentes comunes que permiten a los desarrolladores ahorrar tiempo y esfuerzo al crear una aplicación.
+Los *frameworks* son colecciones de código predefinidos que facilitan la creación de aplicaciones web. Ofrecen un marco de trabajo que incluye estructuras de diseño, reglas de estilo y componentes comunes que permiten a los desarrolladores ahorrar tiempo y esfuerzo al crear una aplicación.
 
-Las librerias, por otro lado, son colecciones de código pre-escrito que se pueden utilizar para resolver problemas comunes y tareas repetitivas. Por ejemplo, si un desarrollador quiere agregar animaciones a su aplicación, puede utilizar una librería de animaciones para ahorrar tiempo en la escritura de código desde cero.
+Las *librerias*, por otro lado, son colecciones de código pre-escrito que se pueden utilizar para resolver problemas comunes y tareas repetitivas. Por ejemplo, si un desarrollador quiere agregar animaciones a su aplicación, puede utilizar una librería de animaciones para ahorrar tiempo en la escritura de código desde cero.

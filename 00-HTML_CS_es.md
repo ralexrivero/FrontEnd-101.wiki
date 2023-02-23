@@ -383,7 +383,7 @@ Los formularios son usados para recopilar informacion del usuario.
 
 La semantica es la forma en que definimos la estructura de la pagina. La semantica es importante porque ayuda a los motores de busqueda a entender la estructura de la pagina.
 
-### Recursos
+### Enlaces de interes
 
 - [HTML Reference](https://developer.mozilla.org/en-US/docs/Web/HTML/Element)
 - [HTML Attributes](https://developer.mozilla.org/en-US/docs/Web/HTML/Attributes)
