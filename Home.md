@@ -110,7 +110,7 @@ console.log("Hola mundo");
 
 - [HTML](./0A-HTML_es.md)
 - [Colores](./0A-CSS_colores_es.md)
-- [[0A-CSS_colores_es|Colores]]
+- [[Colores|0A-CSS_colores_es]]
 - [Framworks CSS](./0A-CSS_frameworks_es.md)
 
 ## Autor
