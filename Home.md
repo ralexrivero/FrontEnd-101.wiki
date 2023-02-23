@@ -88,7 +88,7 @@ console.log("Hola mundo");
 - [Box model](./02-box_model_es.md)
 - [Flexbox](./02-flexbox_es.md)
 - [Grid](./02-grid_es.md)
-- [Responsive design](.wiki/02-responsive_design_es.md)
+- [Responsive design](./wiki/02-responsive_design_es.md)
 - [Fluid Layouts](./02-fluid_layouts_es.md)
 - [Media queries](./02-media_queries_es.md)
 
