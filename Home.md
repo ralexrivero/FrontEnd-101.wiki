@@ -37,15 +37,15 @@ En caso de no poder contar con un entorno de desarrollo local, se puede utilizar
 
 ## Introduccion
 
-En este curso aprenderemos los fundamentos de **HTML**, **CSS** y **JavaScript**, tres tecnologias que son el corazon de la web. HTML es el lenguaje que usamos para crear la estructura de una pagina web, mientras que CSS es el lenguaje que usamos para darle estilo a la pagina y JavaScript es el lenguaje que usamos para darle interactividad a la pagina.
+En este curso aprenderemos los fundamentos de **HTML**, **CSS** y **JavaScript**, tres tecnologías que son el corazón de la web. HTML es el lenguaje que usamos para crear la estructura de una pagina web, mientras que CSS es el lenguaje que usamos para darle estilo a la pagina y JavaScript es el lenguaje que usamos para darle interactividad a la pagina.
 
 ## HTML
 
-**HTML** es el lenguaje que usamos para crear la estructura de una pagina web. **HTML** es un lenguaje de marcado, lo que significa que usamos etiquetas para definir la estructura de la pagina. Por ejemplo, la etiqueta `<h1>` define un encabezado de nivel 1, mientras que la etiqueta `<p>` define un parrafo.
+**HTML** es el lenguaje que usamos para crear la estructura de una pagina web. **HTML** es un lenguaje de marcado, lo que significa que usamos etiquetas para definir la estructura de la pagina. Por ejemplo, la etiqueta `<h1>` define un encabezado de nivel 1, mientras que la etiqueta `<p>` define un párrafo.
 
 ```html
 <h1>Este es un encabezado</h1>
-<p>Este es un parrafo</p>
+<p>Este es un párrafo</p>
 ```
 
 ## CSS
@@ -61,7 +61,7 @@ h1 {
 
 ## JavaScript
 
-**JavaScript** es el lenguaje que usamos para darle interactividad a la pagina. **JavaScript** es un lenguaje de programacion, lo que significa que usamos instrucciones para definir como se comporta la pagina. Por ejemplo, la instruccion `console.log("Hola mundo");` imprime en la consola el texto "Hola mundo".
+**JavaScript** es el lenguaje que usamos para darle interactividad a la pagina. **JavaScript** es un lenguaje de programación, lo que significa que usamos instrucciones para definir como se comporta la pagina. Por ejemplo, la instrucción `console.log("Hola mundo");` imprime en la consola el texto "Hola mundo".
 
 ```js
 console.log("Hola mundo");
@@ -71,7 +71,7 @@ console.log("Hola mundo");
 
 ### Principal
 
-> La seccion principal del curso, donde se encuentran los conceptos esenciales.
+> La sección principal del curso, donde se encuentran los conceptos esenciales.
 
 - [[Introduccion|00-intro_es]]
 - [[HTML cheatsheet|00-HTML_CS_es]]
@@ -80,7 +80,7 @@ console.log("Hola mundo");
 
 ### Conceptos avanzados de diseño web
 
-> La seccion de conceptos avanzados, donde se encuentran los conceptos mas complejos y desarrollados de forma mas profunda.
+> La sección de conceptos avanzados, donde se encuentran los conceptos mas complejos y desarrollados de forma mas profunda.
 
 - [[Fuentes|01-fonts_es]]
 - [[Imagenes|01-img_es]]
@@ -94,9 +94,9 @@ console.log("Hola mundo");
 
 ### Conceptos avanzados de JavaScript
 
-> La seccion de conceptos avanzados de programacion en JavaScript.
+> La sección de conceptos avanzados de programación en JavaScript.
 >
-> **Nota:** Esta seccion esta en desarrollo. Y sera liberada a partir de la primer semana de marzo de 2023
+> **Nota:** Esta sección esta en desarrollo. Estará disponible a partir de la primer semana de marzo de 2023
 
 - [[Variables|03-variables_es]]
 - [[Funciones|3-funciones_es]]
