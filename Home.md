@@ -73,45 +73,44 @@ console.log("Hola mundo");
 
 > La seccion principal del curso, donde se encuentran los conceptos esenciales.
 
-- [Introduccion](./00-intro_es.md)
-- [HTML cheatsheet](./00-HTML_CS_es.md)
-- [CSS cheatsheet](./00-CSS_es.md)
-- [JavaScript](./00-JavaScript_es.md)
+- [[Introduccion|00-intro_es.md]]
+- [[HTML cheatsheet|00-HTML_CS_es.md]]
+- [[CSS cheatsheet|00-CSS_es.md]]
+- [[JavaScript|00-JavaScript_es.md]]
 
 ### Conceptos avanzados de diseño web
 
 > La seccion de conceptos avanzados, donde se encuentran los conceptos mas complejos y desarrollados de forma mas profunda.
 
-- [Fuentes](./01-fonts_es.md)
-- [Imagenes](./01-img_es.md)
-- [Gradientes](./02-gradients_es.md)
-- [Box model](./02-box_model_es.md)
-- [Flexbox](./02-flexbox_es.md)
-- [Grid](./02-grid_es.md)
-- [Responsive design](./wiki/02-responsive_design_es.md)
-- [Fluid Layouts](./02-fluid_layouts_es.md)
-- [Media queries](./02-media_queries_es.md)
+- [[Fuentes|01-fonts_es.md]]
+- [[Imagenes|01-img_es.md]]
+- [[Gradientes|02-gradients_es.md]]
+- [[Box model|02-box_model_es.md]]
+- [[Flexbox|02-flexbox_es.md]]
+- [[Grid|02-grid_es.md]]
+- [[Responsive design|wiki/02-responsive_design_es.md]]
+- [[Fluid Layouts|02-fluid_layouts_es.md]]
+- [[Media queries|02-media_queries_es.md]]
 
 ### Conceptos avanzados de JavaScript
 
 > La seccion de conceptos avanzados de programacion en JavaScript.
 
-- [Variables](./03-variables_es.md)
-- [Funciones](./03-funciones_es.md)
-- [Condicionales](./03-condicionales_es.md)
-- [Bucles](./03-bucles_es.md)
-- [Arrays](./03-arrays_es.md)
-- [Objetos](./03-objetos_es.md)
-- [DOM](./03-dom_es.md)
-- [Eventos](./03-eventos_es.md)
-- [Formularios](./03-formularios_es.md)
+- [[Variables|03-variables_es.md]]
+- [[Funciones|3-funciones_es.md]]
+- [[Condicionales|03-condicionales_es.md]]
+- [[Bucles|03-bucles_es.md]]
+- [[Arrays|03-arrays_es.md]]
+- [[Objetos|03-objetos_es.md]]
+- [[DOM|03-dom_es.md]]
+- [[Eventos|03-eventos_es.md]]
+- [[Formularios|03-formularios_es.md]]
 
 ### Apendice
 
-- [HTML](./0A-HTML_es.md)
-- [Colores](./0A-CSS_colores_es.md)
+- [[HTML|0A-HTML_es.md]]
 - [[Colores|0A-CSS_colores_es]]
-- [Framworks CSS](./0A-CSS_frameworks_es.md)
+- [[Framworks CSS|0A-CSS_frameworks_es.md]]
 
 ## Autor
 
