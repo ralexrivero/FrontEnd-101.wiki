@@ -88,13 +88,15 @@ console.log("Hola mundo");
 - [[Box model|02-box_model_es]]
 - [[Flexbox|02-flexbox_es]]
 - [[Grid|02-grid_es]]
-- [[Responsive design|wiki/02-responsive_design_es]]
+- [[Responsive design|02-responsive_design_es]]
 - [[Fluid Layouts|02-fluid_layouts_es]]
 - [[Media queries|02-media_queries_es]]
 
 ### Conceptos avanzados de JavaScript
 
 > La seccion de conceptos avanzados de programacion en JavaScript.
+>
+> **Nota:** Esta seccion esta en desarrollo. Y sera liberada a partir de la primer semana de marzo de 2023
 
 - [[Variables|03-variables_es]]
 - [[Funciones|3-funciones_es]]
