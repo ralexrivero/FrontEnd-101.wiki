@@ -17,6 +17,8 @@ El viewport es la parte visible de la pagina web. Para poder ajustar el contenid
 Las media queries permiten entregar diseños basados en el tipo de medio. Los tipos de medios son `print`, `speech`, `screen`, `tv`, `projection`, `handheld`, `braille` y `tty`. Con la palabra clave `all` se indica que el estilo aplica a todos los tipo de  medios.
 Las media queries también pueden ser usadas para detectar características del dispositivo, como la orientación, resolución y ancho de la pantalla.
 
+Actualmente los valores de media son `screen`, `print`, `speech` y `all`. 
+
 ```css
 @media all and (min-width: 480px) {
   /* Estilos para pantallas con un ancho mayor a 480px */

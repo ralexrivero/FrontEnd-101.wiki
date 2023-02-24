@@ -1,12 +1,12 @@
 # Responsive
 
-## Que es un sitio web responsive
+## ¿Que es un sitio web responsive?
 
 Un sitio **web responsivo** (también conocido como "**responsive design**") es un sitio web diseñado para adaptarse automáticamente a diferentes tamaños de pantalla, desde pantallas pequeñas de dispositivos móviles hasta pantallas más grandes de escritorio y portátiles. En otras palabras, el diseño del sitio web responde a las características y dimensiones de la pantalla del dispositivo en el que se está visualizando, permitiendo una experiencia de usuario óptima y fácil de usar sin importar el dispositivo utilizado.
 
 Un sitio **web responsivo** se logra mediante el uso de técnicas de diseño y programación que permiten que los elementos de la página, como texto, imágenes y menús, se ajusten automáticamente a la resolución de la pantalla del dispositivo. Esto significa que el contenido del sitio web se presenta de una manera clara y fácil de navegar, sin tener que hacer zoom o desplazarse horizontalmente para ver todo el contenido.
 
-> Responsive web design es una tecnica que usa ****CSS**** para adaptar el diseño de la pagina basado en el tamaño de la pantalla.
+> Responsive web design es una técnica que usa **CSS** para adaptar el diseño de la pagina basado en el tamaño de la pantalla.
 
 ## ¿Por qué es importante un sitio web responsive?
 
