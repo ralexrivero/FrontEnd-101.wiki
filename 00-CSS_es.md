@@ -2,7 +2,7 @@
 
 ## Tabla de contenido
 
-- [guia rapida](#guia_rapida)
+- [guía rápida](#guia_rapida)
 - [selectores](#selectores)
 - [propiedades](#propiedades)
 - [colores](#colores)
@@ -38,16 +38,16 @@ Define el aspecto visual de un documento HTML.
 - `width` ancho
 - `height` alto
 - `display` tipo de display (`block`, `inline`, `inline-block`, `none`)
-- `position` posicion (`static`, `relative`, `absolute`, `fixed`)
-  - `top` posicion superior
-  - `right` posicion derecha
-  - `bottom` posicion inferior
-  - `left` posicion izquierda
+- `position` posición (`static`, `relative`, `absolute`, `fixed`)
+  - `top` posición superior
+  - `right` posición derecha
+  - `bottom` posición inferior
+  - `left` posición izquierda
 - `float` flotar (`left`, `right`, `none`)
 - `clear` limpiar flotantes (`left`, `right`, `both`, `none`)
-- `text-align` alineacion del texto (`left`, `right`, `center`, `justify`)
-- `text-decoration` decoracion del texto (`none`, `underline`, `overline`, `line-through`)
-- `text-transform` transformacion del texto (`uppercase`, `lowercase`, `capitalize`)
+- `text-align` alineación del texto (`left`, `right`, `center`, `justify`)
+- `text-decoration` decoración del texto (`none`, `underline`, `overline`, `line-through`)
+- `text-transform` transformación del texto (`uppercase`, `lowercase`, `capitalize`)
 - `text-indent` sangria del texto
 - `text-shadow` sombra del texto
 - `box-shadow` sombra del elemento
@@ -71,7 +71,7 @@ p {
 - `ID`: Selecciona un elemento con un ID especifico.
 
 ```html
-<p id="demo">Este es un parrafo</p>
+<p id="demo">Este es un párrafo</p>
 ```
 
 ```css
@@ -83,7 +83,7 @@ p {
 - `Clase`: Selecciona todos los elementos con una clase especifica.
 
 ```html
-<p class="demo">Este es un parrafo</p>
+<p class="demo">Este es un párrafo</p>
 ```
 
 ```css
@@ -121,7 +121,7 @@ p, h1, h2 {
 
 ### Colores
 
-Codigos de colores: nombres, hexadecimales, abreviacion hexadecimal, rgb, rgba, hsl, hsla
+Códigos de colores: nombres, hexadecimales, abreviación hexadecimal, rgb, rgba, hsl, hsla
 
 - `red` `#FF0000` `#f00` `rgb(255, 0, 0)` `rgba(255, 0, 0, 1)` `hsl(0, 100%, 50%)` `hsla(0, 100%, 50%, 1)`
 - `green` `#00FF00` `#0f0` `rgb(0, 255, 0)` `rgba(0, 255, 0, 1)` `hsl(120, 100%, 50%)` `hsla(120, 100%, 50%, 1)`
@@ -151,7 +151,7 @@ Codigos de colores: nombres, hexadecimales, abreviacion hexadecimal, rgb, rgba, 
 
 ### Referencia de colores
 
-Usualmente los colores se representan en hexadecimal en numeros en base 16 desde el 00000 al FFFFFF, donde cada par de numeros representa un color, el primero es el rojo, el segundo es el verde y el tercero es el azul. Tambien se pueden especificar los colores en RGB, donde cada valor es un numero entre 0 y 255, donde 0 es el minimo y 255 es el maximo.
+Usualmente los colores se representan en hexadecimal en números en base 16 desde el 00000 al FFFFFF, donde cada par de números representa un color, el primero es el rojo, el segundo es el verde y el tercero es el azul. También se pueden especificar los colores en RGB, donde cada valor es un numero entre 0 y 255, donde 0 es el mínimo y 255 es el máximo.
 En RGBA la transparencia se puede especificar con un valor entre 0 y 1, donde 0 es transparente y 1 es opaco.
 
 ```css
@@ -186,7 +186,7 @@ body {
 Las unidades relativas son unidades que se basan en otras unidades, por ejemplo, en el caso de las unidades de medida de texto, el tamaño de la fuente se basa en el tamaño de la fuente del elemento padre.
 
 - `em` - Unidad relativa de medida de texto, el tamaño de la fuente se basa en el tamaño de la fuente del elemento padre.
-- `rem` - Unidad relativa de medida de texto, el tamaño de la fuente se basa en el tamaño de la fuente del elemento raiz.
+- `rem` - Unidad relativa de medida de texto, el tamaño de la fuente se basa en el tamaño de la fuente del elemento raíz.
 - `vw` - Unidad relativa de medida de ancho, el tamaño se basa en el ancho de la ventana.
 - `vh` - Unidad relativa de medida de alto, el tamaño se basa en el alto de la ventana.
 - `vmin` - Unidad relativa de medida de ancho y alto, el tamaño se basa en el ancho o alto de la ventana, el que sea menor.
@@ -309,9 +309,9 @@ body {
 
 La transformación de texto se puede especificar con la propiedad `text-transform`.
 
-- `uppercase` - Convierte el texto a mayusculas.
-- `lowercase` - Convierte el texto a minusculas.
-- `capitalize` - Convierte el texto a mayusculas y minusculas.
+- `uppercase` - Convierte el texto a mayúsculas.
+- `lowercase` - Convierte el texto a minúsculas.
+- `capitalize` - Convierte el texto a mayúsculas y minúsculas.
 
 ```css
 body {
@@ -608,7 +608,7 @@ Prueba agregar uno a uno los estilos css para ver como cambia el resultado.
   width:200px;
   background-color:pink;
   background-image:url("https://picsum.photos/100/100");
-  backgound-repeat:no-repeat;
+  background-repeat:no-repeat;
   background-size:cover;
 }
 ```
@@ -663,9 +663,9 @@ body {
 
 ## Transformaciones
 
-Las transformaciones una transformacion al elemento
+Las transformaciones una transformación al elemento
 
-- `transform` : Define una transformacion al elemento.
+- `transform` : Define una transformación al elemento.
   - `translate` - Desplaza el elemento.
   - `scale` - Cambia el tamaño del elemento.
   - `rotate` - Rota el elemento.
@@ -681,7 +681,7 @@ body {
 
 ## Hover
 
-Las pseudoclases hover definen el estado de un elemento cuando el mouse esta sobre el elemento y son muy populares para crear efectos de transición en hipervinculos y botones.
+Las pseudoclases hover definen el estado de un elemento cuando el mouse esta sobre el elemento y son muy populares para crear efectos de transición en hipervínculos y botones.
 
 - `hover`
 
@@ -715,7 +715,7 @@ a:hover {
 
 ## Animaciones
 
-Un ejemplo de animacion simple utilizando `@keyframes` y `animation`.
+Un ejemplo de animación simple utilizando `@keyframes` y `animation`.
 
 ```html
 
