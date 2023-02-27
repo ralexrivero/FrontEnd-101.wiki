@@ -90,6 +90,7 @@ console.log("Hola mundo");
 - [[Grid|02-grid_es]]
 - [[Responsive design|02-responsive_design_es]]
 - [[Fluid Layouts|02-fluid_layouts_es]]
+- [[Imagenes responsive|01-img_responsive_es]]
 - [[Media queries|02-media_queries_es]]
 
 ### Conceptos avanzados de JavaScript
