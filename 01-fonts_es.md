@@ -14,3 +14,7 @@
 - [Iconfinder](https://www.iconfinder.com/)
 - [Iconscout](https://iconscout.com/)
 - [Icons8](https://icons8.com/)
+- [ionicons](https://ionic.io/ionicons/)
+- [Material Icons](https://fonts.google.com/icons?selected=Material+Icons)
+- [Bootstrap Icons](https://icons.getbootstrap.com/)
+
