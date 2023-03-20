@@ -96,18 +96,16 @@ console.log("Hola mundo");
 ### Conceptos avanzados de JavaScript
 
 > La sección de conceptos avanzados de programación en JavaScript.
->
-> **Nota:** Esta sección esta en desarrollo. Estará disponible a partir de la primer semana de marzo de 2023
 
-- [[Variables|03-variables_es]]
+- [[Bucles|03-bucles_es]]
+<!-- - [[Variables|03-variables_es]]
 - [[Funciones|3-funciones_es]]
 - [[Condicionales|03-condicionales_es]]
-- [[Bucles|03-bucles_es]]
 - [[Arrays|03-arrays_es]]
 - [[Objetos|03-objetos_es]]
 - [[DOM|03-dom_es]]
 - [[Eventos|03-eventos_es]]
-- [[Formularios|03-formularios_es]]
+- [[Formularios|03-formularios_es]] -->
 
 ### Apendice
 
